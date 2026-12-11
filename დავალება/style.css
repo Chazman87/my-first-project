@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 24px;
+  background-color: #f2f2f2;
+  font-family: "Lexend Deca", sans-serif;
+}
+
+.cards-container {
+  display: flex;
+  width: 100%;
+  max-width: 920px;
+  overflow: hidden;
+  border-radius: 9px;
+}
+
+.card {
+  flex: 1;
+  min-height: 500px;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.card--sedans { background-color: #e38826; }
+.card--suvs { background-color: #006970; }
+.card--luxury { background-color: #004241; }
+
+.card__icon {
+  margin-bottom: 28px;
+  font-size: 32px;
+}
+
+.card__title {
+  margin: 0 0 24px;
+  color: #f2f2f2;
+  font-family: "Big Shoulders Display", cursive;
+  font-size: 32px;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.card__description {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.card__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 146px;
+  min-height: 49px;
+  margin-top: auto;
+  padding: 12px 24px;
+  border: 2px solid #f2f2f2;
+  border-radius: 999px;
+  background-color: #f2f2f2;
+  font-size: 14px;
+  text-decoration: none;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.card--sedans .card__button { color: #b87320; }
+.card--suvs .card__button { color: #006970; }
+.card--luxury .card__button { color: #004241; }
+
+.card__button:hover,
+.card__button:focus-visible {
+  background-color: transparent;
+  color: #ffffff;
+}
+
+.card__button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+
+@media (max-width: 700px) {
+  body {
+    align-items: flex-start;
+    padding: 40px 24px;
+  }
+
+  .cards-container {
+    max-width: 420px;
+    flex-direction: column;
+  }
+
+  .card {
+    min-height: 440px;
+    padding: 44px 48px;
+  }
+
+  .card__description {
+    max-width: 280px;
+  }
+
+  .card__button {
+    margin-top: 28px;
+  }
+}
+
+@media (max-width: 360px) {
+  body { padding: 24px 16px; }
+  .card { padding: 36px 32px; }
+}

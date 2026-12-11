@@ -1,0 +1,118 @@
+ body {
+            margin: 0;
+            padding: 0;
+            background-color: #c9dac6;
+            color: #243247;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #17324d;
+            color: #ffffff;
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+            font-size: 38px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            margin: 8px 0;
+            color: #dce8f2;
+            font-size: 18px;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 35px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: #ffffff;
+            margin-bottom: 24px;
+            padding: 28px 32px;
+            border-radius: 12px;
+            border-left: 5px solid #16a6a1;
+            box-shadow: 0 4px 14px rgba(23, 50, 77, 0.07);
+        }
+
+        h2 {
+            color: #17324d;
+            font-size: 25px;
+            margin: 0 0 18px;
+            padding-bottom: 9px;
+            border-bottom: 2px solid #e3eef2;
+        }
+
+        h3 {
+            color: #087e83;
+            font-size: 19px;
+            margin-top: 22px;
+            margin-bottom: 8px;
+        }
+
+        p {
+            margin: 10px 0;
+        }
+
+        strong {
+            color: #17324d;
+        }
+
+        ul {
+            padding-left: 25px;
+            margin: 12px 0 18px;
+        }
+
+        li {
+            padding-left: 4px;
+            margin-bottom: 9px;
+        }
+
+        li::marker {
+            color: #16a6a1;
+        }
+
+        article {
+            background-color: #f7fafc;
+            padding: 16px 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        article h3 {
+            margin-top: 0;
+        }
+
+        a {
+            color: #087e83;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #075b60;
+            text-decoration: underline;
+        }
+
+        hr {
+            display: none;
+        }
+
+        footer {
+            background-color: #17324d;
+            color: #dce8f2;
+            text-align: center;
+            padding: 22px 15px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 0;
+        }
